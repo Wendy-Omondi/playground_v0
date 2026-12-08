@@ -32,3 +32,39 @@ h2 {
 h3 {
     font-size: var(--font-size-h3);
 }
+
+/* =========================
+   LAYOUT FOUNDATIONS
+========================= */
+
+/* Consistent box sizing */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Main content container */
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin-inline: auto;
+    padding-inline: var(--container-padding);
+}
+/* Section foundations */
+.section {
+    padding-block: clamp(3rem, 6vw, var(--space-4xl));
+}
+
+.section--light {
+    background-color: var(--color-off-white);
+}
+
+.section--warm {
+    background-color: var(--color-warm-sand);
+}
+
+.section--dark {
+    background-color: var(--color-forest);
+    color: var(--color-white);
+}
