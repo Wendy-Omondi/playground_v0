@@ -173,3 +173,151 @@ a:focus-visible {
     outline: 2px solid var(--color-terracotta);
     outline-offset: 4px;
 }
+/* =========================
+   HEADER & NAVIGATION
+========================= */
+
+.site-header {
+    position: relative;
+    z-index: 100;
+    background-color: var(--color-off-white);
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 88px;
+    gap: var(--space-xl);
+}
+
+/* Brand logo */
+.site-logo {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--color-forest);
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.site-logo span {
+    color: var(--color-terracotta);
+}
+
+/* Navigation */
+.site-nav {
+    margin-left: auto;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xl);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list a:not(.btn) {
+    color: var(--color-ink);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    transition: var(--transition-fast);
+}
+
+.nav-list a:not(.btn):hover {
+    color: var(--color-terracotta);
+}
+
+/* Navigation CTA */
+.nav-cta {
+    white-space: nowrap;
+}
+
+/* Mobile menu toggle - hidden on desktop */
+.menu-toggle {
+    display: none;
+}
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+@media (max-width: 768px) {
+
+    .header-container {
+        min-height: 76px;
+    }
+
+    /* Show hamburger button */
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+
+        width: 44px;
+        height: 44px;
+        padding: 10px;
+
+        background: transparent;
+        border: 1px solid var(--color-warm-sand);
+        border-radius: var(--radius-sm);
+
+        cursor: pointer;
+        z-index: 110;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        background-color: var(--color-forest);
+        border-radius: 2px;
+    }
+
+    /* Mobile navigation panel */
+    .header-container {
+        position: relative;
+    }
+    .site-nav {
+        display: none;
+        position: absolute;
+        top: calc(100% + 8px);
+        left: var(--container-padding);
+        right: var(--container-padding);
+
+        padding: var(--space-xl);
+
+        background: rgba(248, 246, 240, 0.88);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+
+        border: 1px solid rgba(255, 255, 255, 0.65);
+        border-radius: var(--radius-lg);
+        box-shadow: 0 12px 32px rgba(37, 41, 35, 0.12);
+
+        z-index: 105;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-lg);
+    }
+
+    .nav-list li {
+        width: 100%;
+    }
+
+    .nav-list a:not(.btn) {
+        display: block;
+        padding: var(--space-sm) 0;
+    }
+
+    .nav-cta {
+        width: 100%;
+        margin-top: var(--space-sm);
+    }
+}

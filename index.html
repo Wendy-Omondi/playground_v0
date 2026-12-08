@@ -18,17 +18,51 @@
 </head>
 <body>
 
-    <header>
-        
+    <header class="site-header">
+        <div class="container header-container">
+            <!-- Brand logo -->
+            <a href="index.html" class="site-logo" aria-label="Playground home">
+                playground<span>.</span>
+            </a>
+            <!-- Mobile menu toggle -->
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <!-- Primary navigation -->
+            <nav
+                class="site-nav"
+                id="primary-navigation"
+                aria-label="Main navigation"
+            >
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#spaces">Our Spaces</a></li>
+                    <li><a href="#work">Our Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li>
+                        <a href="#contact" class="btn btn--primary nav-cta">
+                            Start a Project
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
     </main>
 
     <footer>
-        
     </footer>
-
     <script src="js/main.js" defer></script>
 </body>
 </html>
