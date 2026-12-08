@@ -68,3 +68,108 @@ h3 {
     background-color: var(--color-forest);
     color: var(--color-white);
 }
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-sm);
+
+    padding: 12px 24px;
+    border: 2px solid transparent;
+    border-radius: var(--radius-sm);
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+/* Primary button */
+.btn--primary {
+    background-color: var(--color-forest);
+    color: var(--color-white);
+}
+
+.btn--primary:hover {
+    background-color: var(--color-terracotta);
+}
+
+/* Secondary button */
+.btn--secondary {
+    background-color: var(--color-warm-sand);
+    color: var(--color-ink);
+}
+
+.btn--secondary:hover {
+    background-color: var(--color-golden-hour);
+}
+
+/* Keyboard focus */
+.btn:focus-visible {
+    outline: 3px solid var(--color-golden-hour);
+    outline-offset: 3px;
+}
+
+/* Active button state */
+.btn:active {
+    transform: translateY(1px);
+}
+
+/* Disabled button state */
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .btn,
+    a {
+        transition: none;
+    }
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+    padding: var(--space-xl);
+    background-color: var(--color-white);
+    border: 1px solid var(--color-warm-sand);
+    border-radius: var(--radius-md);
+}
+
+/* Card heading */
+.card h3 {
+    margin-bottom: var(--space-md);
+}
+
+/* Card body */
+.card p {
+    color: var(--color-muted);
+    line-height: var(--line-height-relaxed);
+}
+/* ========================================
+   LINKS
+======================================== */
+a {
+    color: var(--color-forest);
+    text-decoration: none;
+    transition: var(--transition-fast);
+}
+a:hover {
+    color: var(--color-terracotta);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--color-terracotta);
+    outline-offset: 4px;
+}
