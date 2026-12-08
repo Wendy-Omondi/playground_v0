@@ -1,0 +1,60 @@
+:root {
+    /* Brand colours */
+    --color-forest: #244C3A;
+    --color-terracotta: #B9674E;
+    --color-golden-hour: #D5A653;
+    --color-warm-sand: #EDE3D2;
+
+    /* Neutrals */
+    --color-off-white: #F8F6F0;
+    --color-white: #FFFFFF;
+    --color-ink: #252923;
+    --color-muted: #6B716B;
+
+    /* Typography */
+    --font-heading: 'Nunito', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Font sizes */
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+
+    --font-size-h3: clamp(1.5rem, 2vw, 2rem);
+    --font-size-h2: clamp(2rem, 4vw, 3rem);
+    --font-size-h1: clamp(2.5rem, 5vw, 4rem);
+
+    /* Font weights */
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    /* Line heights */
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.7;
+
+    /* Layout */
+    --container-width: 1200px;
+    --container-padding: 24px;
+
+    /* Border radius */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+
+    /* Transitions */
+    --transition-fast: 200ms ease;
+
+    /* Spacing */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+    --space-4xl: 96px;
+}
