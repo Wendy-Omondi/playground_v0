@@ -51,3 +51,141 @@ if (menuToggle && siteNav) {
     });
 
 }
+/* =========================
+   PROJECT GALLERY
+========================= */
+
+const projectCards = document.querySelectorAll(".project-card");
+
+function activateProjectCard(selectedCard) {
+    projectCards.forEach((card) => {
+        const trigger = card.querySelector(
+            ".project-card__trigger"
+        );
+
+        const isSelected = card === selectedCard;
+
+        card.classList.toggle("is-active", isSelected);
+        trigger.setAttribute(
+            "aria-expanded",
+            String(isSelected)
+        );
+    });
+}
+
+projectCards.forEach((card) => {
+    const trigger = card.querySelector(
+        ".project-card__trigger"
+    );
+
+    // Desktop: expand on hover
+    card.addEventListener("mouseenter", () => {
+        if (window.matchMedia("(hover: hover)").matches) {
+            activateProjectCard(card);
+        }
+    });
+
+    // Mobile and keyboard: activate on click
+    trigger.addEventListener("click", () => {
+        activateProjectCard(card);
+    });
+
+    // Keyboard: expand when focused
+    trigger.addEventListener("focus", () => {
+        activateProjectCard(card);
+    });
+});
+/* =========================
+   PROJECT ENQUIRY FORM
+========================= */
+
+const enquiryForm = document.querySelector("#project-enquiry-form");
+
+if (enquiryForm) {
+    const formSteps = enquiryForm.querySelectorAll(".form-step");
+    const progressText = enquiryForm.querySelector(".form-progress__text");
+    const progressLabels = progressText.querySelectorAll("span");
+    const progressBar = enquiryForm.querySelector(".form-progress__bar");
+
+    const backButton = enquiryForm.querySelector(".form-back");
+    const nextButton = enquiryForm.querySelector(".form-next");
+    const submitButton = enquiryForm.querySelector(".form-submit");
+
+    let currentStep = 0;
+
+    function updateFormStep(focusHeading = false) {
+        formSteps.forEach((step, index) => {
+            step.hidden = index !== currentStep;
+        });
+        if (focusHeading) {
+            const heading = formSteps[currentStep].querySelector("h3");
+            heading.setAttribute("tabindex", "-1");
+            heading.focus();
+        }
+
+        const stepNumber = currentStep + 1;
+        const progressPercentage = stepNumber * 20;
+
+        progressLabels[0].textContent = `Step ${stepNumber} of 5`;
+        progressLabels[1].textContent = `${progressPercentage}% complete`;
+
+        progressBar.style.width = `${progressPercentage}%`;
+
+        backButton.hidden = currentStep === 0;
+        nextButton.hidden = currentStep === formSteps.length - 1;
+        submitButton.hidden = currentStep !== formSteps.length - 1;
+
+        const stepHeading = formSteps[currentStep].querySelector("h3");
+
+        if (stepHeading) {
+            stepHeading.focus();
+        }
+    }
+
+    function validateCurrentStep() {
+        const currentFields = formSteps[currentStep].querySelectorAll(
+            "input, select, textarea"
+        );
+
+        for (const field of currentFields) {
+            if (!field.checkValidity()) {
+                field.reportValidity();
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    nextButton.addEventListener("click", () => {
+        if (!validateCurrentStep()) {
+            return;
+        }
+
+        if (currentStep < formSteps.length - 1) {
+            currentStep++;
+            updateFormStep(true);
+        }
+    });
+
+    backButton.addEventListener("click", () => {
+        if (currentStep > 0) {
+            currentStep--;
+            updateFormStep(true);
+        }
+    });
+
+    enquiryForm.addEventListener("submit", (event) => {
+        if (!validateCurrentStep()) {
+            event.preventDefault();
+            return;
+        }
+
+        event.preventDefault();
+
+        // Submission will be connected after the form is styled and tested.
+        alert("Thank you! The form is ready for submission setup.");
+    });
+
+    updateFormStep();
+}
