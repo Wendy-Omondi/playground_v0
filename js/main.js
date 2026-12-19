@@ -96,6 +96,33 @@ projectCards.forEach((card) => {
     });
 });
 /* =========================
+   HOMEPAGE HERO GALLERY
+========================= */
+
+const heroImages = document.querySelectorAll(
+    ".hero-gallery__image"
+);
+
+const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+);
+
+if (heroImages.length > 1 && !prefersReducedMotion.matches) {
+
+    let currentImage = 0;
+
+    setInterval(() => {
+
+        heroImages[currentImage].classList.remove("is-active");
+
+        currentImage = (currentImage + 1) % heroImages.length;
+
+        heroImages[currentImage].classList.add("is-active");
+
+    }, 6500);
+
+}
+/* =========================
    PROJECT ENQUIRY FORM
 ========================= */
 
