@@ -216,3 +216,24 @@ if (enquiryForm) {
 
     updateFormStep();
 }
+/* =========================
+   OUR APPROACH — CARD INTERACTION
+========================= */
+
+const approachTriggers = document.querySelectorAll(
+    ".about-approach__trigger"
+);
+
+approachTriggers.forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+        const isExpanded = trigger.getAttribute("aria-expanded") === "true";
+
+        // Close all other cards.
+        approachTriggers.forEach((otherTrigger) => {
+            otherTrigger.setAttribute("aria-expanded", "false");
+        });
+
+        // Toggle the selected card.
+        trigger.setAttribute("aria-expanded", String(!isExpanded));
+    });
+});

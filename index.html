@@ -13,6 +13,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+    <link rel="icon" type="image/png" href="./favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="./favicon/favicon.svg" />
+    <link rel="shortcut icon" href="./favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="./favicon/site.webmanifest" />
+
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -50,7 +56,6 @@
                 <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="our_spaces.html">Products/Services</a></li>
                 <li><a href="our_work.html">Our Work</a></li>
-                <li><a href="about.html">About Us</a></li>
                 <li>
                     <a href="https://wa.me/254720831593" class="btn btn--primary nav-cta" target="_blank"
                     rel="noopener noreferrer">
@@ -96,14 +101,14 @@
                 <!-- Hero introduction -->
                 <div class="hero-content">
                     <p class="hero-eyebrow">
-                        Playground Design & Development
+                        Play Equipment, Artificial Grass & Sports Surfaces
                     </p>
                     <h1>
                         Spaces made for <span>play</span>
                         <span>sport</span> and <span>connection.</span>
                     </h1>
                     <p class="hero-description">
-                        We design, supply and build playgrounds, sports
+                        We supply and build playgrounds, sports
                         facilities and recreational spaces that bring
                         people together.
                     </p>
@@ -159,173 +164,224 @@
                     </p>
                 </div>
                 <div class="about-approach__steps">
-                    <article class="about-approach__step" >
-                        <span class="about-approach__number">01</span>
-                        <h3>Discovery</h3>
-                        <p>
-                            We learn about your vision, intended users,
-                            needs and project goals.
-                        </p>
+                    <article class="about-approach__step">
+                        <button
+                            class="about-approach__trigger"
+                            type="button"
+                            aria-expanded="false"
+                            aria-controls="approach-description-01"
+                        >
+                            <span class="about-approach__number">01</span>
+                            <span class="about-approach__title" role="heading" aria-level="3">
+                                Discovery
+                            </span>
+                            <span
+                                class="about-approach__description"
+                                id="approach-description-01"
+                            >
+                                We learn about your vision, intended users,
+                                needs and project goals.
+                            </span>
+                            <span class="about-approach__cue" aria-hidden="true">
+                                Read more →
+                            </span>
+                        </button>
                     </article>
-                    <article class="about-approach__step" tabindex="0">
-                        <span class="about-approach__number">02</span>
-                        <h3>Site Assessment</h3>
-                        <p>
-                            We evaluate the space, ground conditions
-                            and practical requirements.
-                        </p>
+                    <article class="about-approach__step">
+                        <button class="about-approach__trigger" type="button"
+                            aria-expanded="false" aria-controls="approach-description-02">
+                            <span class="about-approach__number">02</span>
+                            <span class="about-approach__title" role="heading" aria-level="3">Site Assessment</span>
+                            <span class="about-approach__description" id="approach-description-02">
+                                We evaluate the space, ground conditions
+                                and practical requirements.
+                            </span>
+                            <span class="about-approach__cue" aria-hidden="true">Read more →</span>
+                        </button>
                     </article>
-                    <article class="about-approach__step" tabindex="0">
-                        <span class="about-approach__number">03</span>
-                        <h3>Design & Planning</h3>
-                        <p>
-                            We develop a suitable design, materials
-                            and plan for the project.
-                        </p>
+                    <article class="about-approach__step">
+                        <button class="about-approach__trigger" type="button"
+                            aria-expanded="false" aria-controls="approach-description-03">
+                            <span class="about-approach__number">03</span>
+                            <span class="about-approach__title" role="heading" aria-level="3">Design & Planning</span>
+                            <span class="about-approach__description" id="approach-description-03">
+                                We develop a suitable design, materials
+                                and plan for the project.
+                            </span>
+                            <span class="about-approach__cue" aria-hidden="true">Read more →</span>
+                        </button>
                     </article>
-                    <article class="about-approach__step" tabindex="0">
-                        <span class="about-approach__number">04</span>
-                        <h3>Site Preparation</h3>
-                        <p>
-                            We prepare the ground and space
-                            for the planned works.
-                        </p>
+                    <article class="about-approach__step">
+                        <button class="about-approach__trigger" type="button"
+                            aria-expanded="false" aria-controls="approach-description-04">
+                            <span class="about-approach__number">04</span>
+                            <span class="about-approach__title" role="heading" aria-level="3">Site Preparation</span>
+                            <span class="about-approach__description" id="approach-description-04">
+                                We prepare the ground and space
+                                for the planned works.
+                            </span>
+                            <span class="about-approach__cue" aria-hidden="true">Read more →</span>
+                        </button>
                     </article>
-                    <article class="about-approach__step" tabindex="0">
-                        <span class="about-approach__number">05</span>
-                        <h3>Supply & Installation</h3>
-                        <p>
-                            We supply and install the required
-                            equipment and materials.
-                        </p>
+                    <article class="about-approach__step">
+                        <button class="about-approach__trigger" type="button"
+                            aria-expanded="false" aria-controls="approach-description-05">
+                            <span class="about-approach__number">05</span>
+                            <span class="about-approach__title" role="heading" aria-level="3">Supply & Installation</span>
+                            <span class="about-approach__description" id="approach-description-05">
+                                We supply and install the required
+                                equipment and materials.
+                            </span>
+                            <span class="about-approach__cue" aria-hidden="true">Read more →</span>
+                        </button>
                     </article>
-                    <article class="about-approach__step" tabindex="0">
-                        <span class="about-approach__number">06</span>
-                        <h3>Construction & Finishing</h3>
-                        <p>
-                            We build the planned facilities
-                            and complete the finishing works.
-                        </p>
+                    <article class="about-approach__step">
+                        <button class="about-approach__trigger" type="button"
+                            aria-expanded="false" aria-controls="approach-description-06">
+                            <span class="about-approach__number">06</span>
+                            <span class="about-approach__title" role="heading" aria-level="3">Construction & Finishing</span>
+                            <span class="about-approach__description" id="approach-description-06">
+                                We build the planned facilities
+                                and complete the finishing works.
+                            </span>
+                            <span class="about-approach__cue" aria-hidden="true">Read more →</span>
+                        </button>
                     </article>
-                    <article class="about-approach__step" tabindex="0">
-                        <span class="about-approach__number">07</span>
-                        <h3>Inspection & Handover</h3>
-                        <p>
-                            We review the completed work
-                            and hand over the finished space.
-                        </p>
+                    <article class="about-approach__step">
+                        <button class="about-approach__trigger" type="button"
+                            aria-expanded="false" aria-controls="approach-description-07">
+                            <span class="about-approach__number">07</span>
+                            <span class="about-approach__title" role="heading" aria-level="3">Inspection & Handover</span>
+                            <span class="about-approach__description" id="approach-description-07">
+                                We review the completed work
+                                and hand over the finished space.
+                            </span>
+                            <span class="about-approach__cue" aria-hidden="true">Read more →</span>
+                        </button>
                     </article>
                 </div>
             </div>
         </section>
-        <!-- <section class="about-cta">
-            <div class="container about-cta__container">
-                <div class="about-cta__content">
-                    <span class="section-eyebrow">Have a Project in Mind?</span>
-                    <h2>
-                        Let's create
-                        <span>room for play.</span>
-                    </h2>
+        <section class="who-we-serve" id="who-we-serve">
+            <div class="container">
+                <div class="who-we-serve__heading">
+                    <span class="section-eyebrow">Who We Serve</span>
+                    <h2>Solutions for every space.</h2>
                     <p>
-                        Whether you're planning a school playground,
-                        a shared community space or an outdoor
-                        recreation area, we'd love to hear about it.
+                        From school playgrounds and residential play areas
+                        to sports facilities and shared recreational spaces,
+                        we supply and install solutions designed around
+                        the needs of each environment.
                     </p>
-                    <a href="plan-your-project.html" class="btn btn--primary">
-                        Plan Your Project
-                    </a>
+                </div>
+                <div class="who-we-serve__list">
+                    <article class="serve-item">
+                        <span class="serve-item__number">01</span>
+                        <div class="serve-item__content">
+                            <h3>Schools & Learning</h3>
+                            <p>
+                                Playground equipment and impact-absorbing
+                                surfaces that support active play and
+                                safer learning environments.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="serve-item">
+                        <span class="serve-item__number">02</span>
+                        <div class="serve-item__content">
+                            <h3>Residential</h3>
+                            <p>
+                                Play areas and outdoor surfaces that make
+                                residential spaces more welcoming,
+                                functional and enjoyable.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="serve-item">
+                        <span class="serve-item__number">03</span>
+                        <div class="serve-item__content">
+                            <h3>Commercial & Public</h3>
+                            <p>
+                                Durable play and recreational installations
+                                that add practical value to malls, stadia
+                                and other shared spaces.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="serve-item">
+                        <span class="serve-item__number">04</span>
+                        <div class="serve-item__content">
+                            <h3>Sports & Recreation</h3>
+                            <p>
+                                Purpose-built courts, running tracks and
+                                recreational surfaces designed for movement,
+                                sport and everyday use.
+                            </p>
+                        </div>
+                    </article>
                 </div>
             </div>
-        </section> -->
+        </section>
+        <!-- END WHO WE SERVE -->
         <section class="projects-section" id="work">
             <div class="container">
                 <div class="projects-heading">
                     <span class="section-eyebrow">Our Work</span>
-                    <h2>Spaces that bring play to life.</h2>
+                    <h2>Spaces we've brought to life.</h2>
                     <p>
-                        Explore some of the spaces and possibilities
-                        Playground creates for different environments.
+                        A glimpse of the playgrounds, sports facilities
+                        and recreational spaces we create.
                     </p>
                 </div>
-                <div class="project-gallery">
-                    <!-- School project -->
-                    <article class="project-card is-active">
-                        <button
-                            class="project-card__trigger"
-                            type="button"
-                            aria-expanded="true"
-                        >
-                            <span class="project-card__image project-card__image--school"></span>
-                            <span class="project-card__overlay"></span>
-                            <span class="project-card__title">
-                                <span class="project-card__category">Education</span>
-                                <span class="project-card__name">School Playgrounds</span>
-                            </span>
-                            <span class="project-card__details">
-                                <span class="project-card__description">
-                                    Play spaces designed for learning,
-                                    movement and discovery.
-                                </span>
-                                <span class="project-card__stats">
-                                    <span>Location: To be confirmed</span>
-                                    <span>Area: To be confirmed</span>
-                                </span>
-                                <span class="project-card__link">Explore project ↗</span>
-                            </span>
-                        </button>
+                <div class="work-preview">
+                    <!-- Featured sports facilities image -->
+                    <article class="work-preview__item work-preview__item--featured">
+                        <div class="work-preview__image">
+                            <img
+                                src="assets/images/willokat_basketball_and_tennsi_courts_kenya.jpeg"
+                                alt="Basketball and tennis courts by WillowKat"
+                                loading="lazy"
+                            >
+                        </div>
+                        <div class="work-preview__caption">
+                            <span>Sports & Recreation</span>
+                            <h3>Basketball & Tennis Courts</h3>
+                        </div>
                     </article>
-                    <!-- Commercial project -->
-                    <article class="project-card">
-                        <button
-                            class="project-card__trigger"
-                            type="button"
-                            aria-expanded="false"
-                        >
-                            <span class="project-card__image project-card__image--commercial"></span>
-                            <span class="project-card__overlay"></span>
-                            <span class="project-card__title">
-                                <span class="project-card__category">Commercial</span>
-                                <span class="project-card__name">Shared Play Spaces</span>
-                            </span>
-                            <span class="project-card__details">
-                                <span class="project-card__description">
-                                    Inviting play environments for
-                                    commercial and shared spaces.
-                                </span>
-                                <span class="project-card__stats">
-                                    <span>Location: To be confirmed</span>
-                                    <span>Area: To be confirmed</span>
-                                </span>
-                                <span class="project-card__link">Explore project ↗</span>
-                            </span>
-                        </button>
+                    <!-- Artificial grass image -->
+                    <article class="work-preview__item">
+                        <div class="work-preview__image">
+                            <img
+                                src="assets/images/willowkat_playground_artificial_grass_nairobi_kenya.jpeg"
+                                alt="WillowKat artificial grass installation"
+                                loading="lazy"
+                            >
+                        </div>
+                        <div class="work-preview__caption">
+                            <span>Landscaping & Surfaces</span>
+                            <h3>Artificial Grass</h3>
+                        </div>
                     </article>
-                    <!-- Residential project -->
-                    <article class="project-card">
-                        <button
-                            class="project-card__trigger"
-                            type="button"
-                            aria-expanded="false"
-                        >
-                            <span class="project-card__image project-card__image--residential"></span>
-                            <span class="project-card__overlay"></span>
-                            <span class="project-card__title">
-                                <span class="project-card__category">Residential</span>
-                                <span class="project-card__name">Home Play Spaces</span>
-                            </span>
-                            <span class="project-card__details">
-                                <span class="project-card__description">
-                                    Thoughtful play areas for homes
-                                    and residential developments.
-                                </span>
-                                <span class="project-card__stats">
-                                    <span>Location: To be confirmed</span>
-                                    <span>Area: To be confirmed</span>
-                                </span>
-                                <span class="project-card__link">Explore project ↗</span>
-                            </span>
-                        </button>
+                    <!-- Basketball court image -->
+                    <article class="work-preview__item">
+                        <div class="work-preview__image">
+                            <img
+                                src="assets/images/willowkat_basketball_court_kenya.jpeg"
+                                alt="WillowKat basketball court installation"
+                                loading="lazy"
+                            >
+                        </div>
+                        <div class="work-preview__caption">
+                            <span>Sports & Recreation</span>
+                            <h3>Basketball Courts</h3>
+                        </div>
                     </article>
+                </div>
+                <div class="work-preview__footer">
+                    <a href="our_work.html" class="work-preview__link">
+                        Explore All Projects
+                        <span aria-hidden="true">↗</span>
+                    </a>
                 </div>
             </div>
         </section>
@@ -345,9 +401,13 @@
                         a shared outdoor space or something closer to
                         home, we'd love to hear what you have in mind.
                     </p>
-                    <a href="mailto:YOUR-EMAIL@example.com"
-                    class="btn contact-cta">
-                        Start a Project
+                    <a
+                        href="https://wa.me/254720831593?text=Hello%20WillowKat%2C%20I%27d%20like%20to%20discuss%20a%20project."
+                        class="btn contact-cta"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Start a Conversation
                     </a>
                 </div>
             </div>
@@ -358,22 +418,24 @@
             <div class="site-footer__main">
                 <div class="site-footer__brand">
                     <a href="index.html" class="site-footer__logo">
-                        playground<span>.</span>
+                        WillowKat<span>.</span>
                     </a>
                     <p>
-                        Thoughtfully designed playgrounds and
-                        outdoor play spaces for schools,
-                        communities and beyond.
+                        Play equipment, specialist flooring solutions,
+                        sports facilities and recreational spaces,
+                        supplied and built across Kenya.
                     </p>
                 </div>
                 <div class="site-footer__links">
                     <div class="site-footer__column">
                         <h2>Explore</h2>
                         <ul>
+                            <li><a href="index.html#about">About Us</a></li>
                             <li><a href="index.html">Home</a></li>
-                            <li><a href="our_spaces.html">Our Spaces</a></li>
+                            <li>
+                                <a href="our_spaces.html">Products/Services</a>
+                            </li>
                             <li><a href="our_work.html">Our Work</a></li>
-                            <li><a href="about.html">About Us</a></li>
                         </ul>
                     </div>
                     <div class="site-footer__column">
@@ -386,25 +448,107 @@
                             </li>
                             <li>
                                 <a href="mailto:YOUR-EMAIL@example.com">
-                                    YOUR-EMAIL@example.com
+                                    Email Us
                                 </a>
                             </li>
                             <li>
-                                <a href="tel:YOUR-PHONE-NUMBER">
-                                    YOUR-PHONE-NUMBER
+                                <a
+                                    href="https://wa.me/254720831593"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    WhatsApp
+                                </a>
+                            </li>
+                            <li>
+                                <a href="tel:+254720831593">
+                                    +254 720 831 593
                                 </a>
                             </li>
                         </ul>
+                    </div>
+                    <div class="site-footer__column site-footer__social">
+                        <h2>Follow Us</h2>
+                        <div class="site-footer__socials">
+                            <!-- TikTok -->
+                            <a href="YOUR-TIKTOK-URL"
+                               aria-label="TikTok"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <!-- TikTok icon -->
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill="currentColor"
+                                        d="M19.6 7.2a6.5 6.5 0 0 1-3.9-1.3v8.2a6.1 6.1 0 1 1-6.1-6.1c.4 0 .8 0 1.2.1v3.4a2.8 2.8 0 1 0 1.8 2.6V2h3.2a6.5 6.5 0 0 0 3.8 3.9v1.3Z"/>
+                                </svg>
+                            </a>
+                            <!-- Instagram -->
+                            <a href="YOUR-INSTAGRAM-URL"
+                               aria-label="Instagram"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="3" width="18" height="18"
+                                        rx="5" fill="none" stroke="currentColor"
+                                        stroke-width="2"/>
+                                    <circle cx="12" cy="12" r="4"
+                                        fill="none" stroke="currentColor"
+                                        stroke-width="2"/>
+                                    <circle cx="17.5" cy="6.5" r="1.2"
+                                        fill="currentColor"/>
+                                </svg>
+                            </a>
+                            <!-- LinkedIn -->
+                            <a href="YOUR-LINKEDIN-URL"
+                               aria-label="LinkedIn"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill="currentColor"
+                                        d="M5.2 3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3.3 9h3.8v12H3.3V9Zm6.1 0H13v1.6h.1A4.1 4.1 0 0 1 16.8 8c3.9 0 4.6 2.5 4.6 5.7V21h-3.8v-6.5c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V21H9.4V9Z"/>
+                                </svg>
+                            </a>
+                            <!-- WhatsApp -->
+                            <a href="https://wa.me/254720831593"
+                               aria-label="WhatsApp"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <svg viewBox="0 0 32 32" aria-hidden="true">
+                                    <path fill="currentColor"
+                                        d="M16 3a12.8 12.8 0 0 0-11 19.3L3.3 29l6.9-1.8A12.9 12.9 0 1 0 16 3Zm0 23.5c-2 0-4-.5-5.7-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.5a10.4 10.4 0 1 1 9.4 5.1Zm5.7-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.7 5.8 5.1.8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4Z"/>
+                                </svg>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
             <div class="site-footer__bottom">
                 <p>
-                    &copy; 2026 Playground. All rights reserved.
+                    &copy; 2026 WillowKat. All rights reserved.
                 </p>
             </div>
         </div>
     </footer>
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a
+        href="https://wa.me/254720831593"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with WillowKat on WhatsApp"
+        title="Chat with us on WhatsApp"
+    >
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 32 32"
+            aria-hidden="true"
+            focusable="false"
+        >
+            <path
+                fill="currentColor"
+                d="M16 3a12.8 12.8 0 0 0-11 19.3L3.3 29l6.9-1.8A12.9 12.9 0 1 0 16 3Zm0 23.5c-2 0-4-.5-5.7-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.5a10.4 10.4 0 1 1 9.4 5.1Zm5.7-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.7 5.8 5.1.8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4Z"
+            />
+        </svg>
+    </a>
     <script src="js/main.js" defer></script>
 </body>
 </html>
